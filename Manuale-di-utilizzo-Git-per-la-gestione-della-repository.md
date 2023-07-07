@@ -27,7 +27,9 @@ A questo punto è possibile procedere con le modifiche del codice, ripetere gli 
 
 Quando lo sviluppo della nuova feature è stato completato è possibile unire (merge) il codice del nuovo branch con quello del branch main, per farlo seguire la seguente procedura:
 
-1. creare una pull request
+1. creare una pull request  
+
+**DA CONTINUARE..**
 
 ## Situazioni comuni
 
