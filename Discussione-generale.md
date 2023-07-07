@@ -1,1 +1,0 @@
-Utilizziamo questa pagina per discussioni generali relative al progetto.
